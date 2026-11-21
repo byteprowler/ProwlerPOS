@@ -3,6 +3,7 @@
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 import { useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { fadeUp, staggerContainer, blurReveal, scaleIn } from '@/lib/animations'
 import MagneticButton from '@/components/animations/MagneticButton'
 import {  Zap } from 'lucide-react'
@@ -130,7 +131,13 @@ export default function HeroSection() {
                     whileHover={{ y: -5, scale: 1.1, zIndex: 10 }}
                     className="w-11 h-11 rounded-full border-2 border-[var(--background)] bg-slate-200 overflow-hidden shadow-lg cursor-pointer"
                   >
-                    <img src={`https://i.pravatar.cc/100?img=${i + 20}`} alt="User" className="w-full h-full object-cover" />
+                    <Image
+                      src={`https://i.pravatar.cc/100?img=${i + 20}`}
+                      alt="User"
+                      width={44}
+                      height={44}
+                      className="w-full h-full object-cover"
+                    />
                   </motion.div>
                 ))}
               </div>

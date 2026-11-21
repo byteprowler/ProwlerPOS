@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 import { scaleIn } from '@/lib/animations'
 
 interface ProductImagePreviewProps {
@@ -29,11 +30,13 @@ export default function ProductImagePreview({
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         className="w-full h-full"
       >
-        <img
+        <Image
           src={src}
           alt={alt}
+          width={800}
+          height={600}
           className="w-full h-auto object-cover"
-          loading={priority ? 'eager' : 'lazy'}
+          priority={priority}
         />
       </motion.div>
       

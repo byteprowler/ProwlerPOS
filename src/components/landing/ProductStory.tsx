@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion'
 import { useRef } from 'react'
 import Link from 'next/link';
+import Image from 'next/image'
 import { 
   UserPlus, 
   ChefHat, 
@@ -105,7 +106,15 @@ const StoryStep = ({
           {index === 1 && (
             <div className="relative">
               <div className="flex items-center gap-4 mb-4">
-                <div className="w-10 h-10 rounded-full bg-slate-100 overflow-hidden"><img src="https://i.pravatar.cc/100?img=32" alt="Waiter" /></div>
+                <div className="w-10 h-10 rounded-full bg-slate-100 overflow-hidden">
+                  <Image
+                    src="https://i.pravatar.cc/100?img=32"
+                    alt="Waiter"
+                    width={40}
+                    height={40}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
                 <div>
                   <p className="text-xs font-black text-[var(--foreground)]">Waiter app</p>
                   <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Sending to kitchen…</p>

@@ -128,7 +128,7 @@ export default function Footer() {
               © {new Date().getFullYear()} Prowler. All rights reserved.
             </p>
             <div className="flex items-center gap-8">
-              <Link href="#" className="text-[10px] font-black text-slate-500 hover:text-white transition-colors uppercase tracking-[0.3em]">Privacy</Link>
+              <Link href="/privacy" className="text-[10px] font-black text-slate-500 hover:text-white transition-colors uppercase tracking-[0.3em]">Privacy</Link>
               <Link href="#" className="text-[10px] font-black text-slate-500 hover:text-white transition-colors uppercase tracking-[0.3em]">Terms</Link>
             </div>
           </div>

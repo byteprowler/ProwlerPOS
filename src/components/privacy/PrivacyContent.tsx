@@ -275,7 +275,7 @@ export default function PrivacyContent() {
           <aside className="hidden lg:block lg:col-span-4 sticky top-28">
             <nav
               aria-label="Privacy Policy Sections"
-              className="bg-white border border-slate-200/80 rounded-3xl p-5 shadow-sm max-h-[calc(100vh-8.5rem)] overflow-y-auto"
+              className="bg-white border border-slate-200/80 rounded-3xl p-5 pr-3 shadow-sm max-h-[calc(100vh-8.5rem)] max-h-[calc(100dvh-8.5rem)] overflow-y-auto prowler-scrollbar"
             >
               <p className="px-3 pb-3 mb-2 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 border-b border-slate-100">
                 Contents

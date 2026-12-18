@@ -227,8 +227,6 @@ export default function Navbar() {
             <motion.div
               key="mobile-nav-panel"
               id="mobile-nav-menu"
-              role="dialog"
-              aria-modal="true"
               aria-label="Mobile navigation"
               initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 16, scale: 0.97 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -237,7 +235,7 @@ export default function Navbar() {
               onAnimationComplete={() => {
                 setPhase((current) => (current === 'OPENING' ? 'OPEN' : current))
               }}
-              className="fixed top-24 sm:top-28 left-4 right-4 z-50 xl:hidden bg-white/95 backdrop-blur-2xl border border-slate-200 shadow-2xl rounded-[2.5rem] overflow-y-auto max-h-[calc(100vh-7.5rem)] max-h-[calc(100dvh-7.5rem)]"
+              className="fixed top-24 sm:top-28 left-4 right-4 z-50 xl:hidden bg-white/95 backdrop-blur-2xl border border-slate-200 shadow-2xl rounded-[2.5rem] overflow-y-auto max-h-[calc(100vh-7.5rem)] max-h-[calc(100dvh-7.5rem)] prowler-scrollbar"
             >
               <nav aria-label="Mobile" className="p-6 space-y-2">
                 {NAV_LINKS.map((link) => {

@@ -96,7 +96,7 @@ function InteractiveTicket() {
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen bg-[var(--background)] flex items-center justify-center relative overflow-hidden px-4">
+    <div className="min-h-screen bg-[var(--background)] flex items-center justify-center relative overflow-hidden px-4 pt-32 sm:pt-36 pb-16">
       {/* Dynamic Background */}
       <div className="absolute inset-0 w-full h-full">
         <motion.div
